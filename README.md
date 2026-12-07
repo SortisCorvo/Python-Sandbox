@@ -16,54 +16,54 @@
 #### 目录
 - [你好，Python](Hello_python.py)
 - 第二章
-  - 习题 [2-1](CrashCourse\Chapter02\2-1.py)
-  - 习题 [2-2](CrashCourse\Chapter02\2-2.py)
-  - 习题 [2-3](CrashCourse\Chapter02\2-3.py)
-  - 习题 [2-4](CrashCourse\Chapter02\2-4.py)
-  - 习题 [2-5](CrashCourse\Chapter02\2-5.py)
-  - 习题 [2-6](CrashCourse\Chapter02\2-6.py)
-  - 习题 [2-7](CrashCourse\Chapter02\2-7.py)
-  - 习题 [2-8](CrashCourse\Chapter02\2-8.py)
-  - 习题 [2-9](CrashCourse\Chapter02\2-9.py)
-  - 习题 [2-10](CrashCourse\Chapter02\2-10.py)
-  - 习题 [2-12](CrashCourse\Chapter02\2-12.py)
+  - 习题 [2-1](CrashCourse/Chapter02/2-1.py)
+  - 习题 [2-2](CrashCourse/Chapter02/2-2.py)
+  - 习题 [2-3](CrashCourse/Chapter02/2-3.py)
+  - 习题 [2-4](CrashCourse/Chapter02/2-4.py)
+  - 习题 [2-5](CrashCourse/Chapter02/2-5.py)
+  - 习题 [2-6](CrashCourse/Chapter02/2-6.py)
+  - 习题 [2-7](CrashCourse/Chapter02/2-7.py)
+  - 习题 [2-8](CrashCourse/Chapter02/2-8.py)
+  - 习题 [2-9](CrashCourse/Chapter02/2-9.py)
+  - 习题 [2-10](CrashCourse/Chapter02/2-10.py)
+  - 习题 [2-12](CrashCourse/Chapter02/2-12.py)
   ---
   
 - 第三章
-  - 习题 [3-1](CrashCourse\Chapter03\3-1.py)
-  - 习题 [3-2](CrashCourse\Chapter03\3-2.py)
-  - 习题 [3-3](CrashCourse\Chapter03\3-3.py)
-  - 习题 [3-4](CrashCourse\Chapter03\3-4.py)
-  - 习题 [3-5](CrashCourse\Chapter03\3-5.py)
-  - 习题 [3-6](CrashCourse\Chapter03\3-6.py)
-  - 习题 [3-7](CrashCourse\Chapter03\3-7.py)
-  - 习题 [3-8](CrashCourse\Chapter03\3-8.py)
-  - 习题 [3-9](CrashCourse\Chapter03\3-9.py)
-  - 习题 [3-10](CrashCourse\Chapter03\3-10.py)
-  - 习题 [3-11](CrashCourse\Chapter03\3-11.py)
+  - 习题 [3-1](CrashCourse/Chapter03/3-1.py)
+  - 习题 [3-2](CrashCourse/Chapter03/3-2.py)
+  - 习题 [3-3](CrashCourse/Chapter03/3-3.py)
+  - 习题 [3-4](CrashCourse/Chapter03/3-4.py)
+  - 习题 [3-5](CrashCourse/Chapter03/3-5.py)
+  - 习题 [3-6](CrashCourse/Chapter03/3-6.py)
+  - 习题 [3-7](CrashCourse/Chapter03/3-7.py)
+  - 习题 [3-8](CrashCourse/Chapter03/3-8.py)
+  - 习题 [3-9](CrashCourse/Chapter03/3-9.py)
+  - 习题 [3-10](CrashCourse/Chapter03/3-10.py)
+  - 习题 [3-11](CrashCourse/Chapter03/3-11.py)
 ---
 - 一些笔记
-  - 笔记 [关于 self](CrashCourse\Notes\飞船.md)
-  - 笔记 [`if` / `elif` 与重新赋值的坑](CrashCourse\Notes\题.md)
+  - 笔记 [关于 self](CrashCourse/Notes/飞船.md)
+  - 笔记 [`if` / `elif` 与重新赋值的坑](CrashCourse/Notes/题.md)
 
 ## 二、pygame
 这个是我学习 **游戏开发** 的文件夹！  
 因为我之前在 C++ 那边用过 **raylib**，所以转到 Python 之后很自然地就找了对应的库，`pygame` 是 Python 里最常用的那个，这个文件夹目前还很空，只有一个窗口和关闭事件
 #### 目录
-  - [你好，pygame](pygame\Hello_pygame.py)
+  - [你好，pygame](pygame/Hello_pygame.py)
 
 ## 三、OneFileWorks
 这个是我用 Python **写的小工具** 合集，也是我目前为止写过最长的 Python 代码！  
 **需要注意：** 这个文件夹里的东西基本都是在 AI 的帮助下写的，我主要是在读代码、改配置、调报错，所以严格来说不算我"独立开发"，放上来主要是为了记录一下自己学到哪了
 #### 目录
-- #### [Discord 机器人](OneFileWorks\bot.py)  
+- #### [Discord 机器人](OneFileWorks/bot.py)  
   这个是接在 **Discord** 上的聊天机器人，用 `discord.py` 接收消息，再转给 **DeepSeek** 的 API 生成回复  
   因为不想每次都重新开始聊，所以用两个变量存了上一轮的用户消息和机器人回复，每次请求时把它们一起塞进 `messages` 列表里，算是 ~~穷人的~~ 最简陋的上下文记忆
-- #### [Twitter 自动回复](OneFileWorks\main.py)  
+- #### [Twitter 自动回复](OneFileWorks/main.py)  
   这个是定时搜索 **推特** 上 @ 我的推文，然后用 **Gemini** 生成回复再发回去的小脚本  
   为了防止重复回复同一条推文，把已经回过的推文 ID 存进了 `replied_v2.txt`，每次启动时先读出来放进一个 `set`，发完再追加写入
   **需要注意：** 这个文件目前 **跑不起来**，因为我还没有 Twitter 的开发密钥，文件里几个大写的变量名（比如 `TWITTER_API_KEY`）都还没有定义，属于 **未完成** 状态
-- #### [Excel 账本脚本](OneFileWorks\excel.py)
+- #### [Excel 账本脚本](OneFileWorks/excel.py)
   一个简单的账本脚本，目前还在 v2 版本，支持 **输入记录**、**每日总结**、**不同类型的支出统计**
 ---
-  - 笔记 [Excel 脚本](OneFileWorks\Notes\excel.md)
+  - 笔记 [Excel 脚本](OneFileWorks/Notes/excel.md)
