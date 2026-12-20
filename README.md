@@ -15,6 +15,8 @@
 **另外：** Python 是我在学完 `C` 和 `C++` 之后才开始碰的语言，所以前面几章的题目我写得飞快，笔记也很少，大部分精力都花在 ~~研究为什么不用写分号和花括号~~ 适应缩进上了......
 #### 目录
 - [你好，Python](Hello_python.py)
+
+---
 - 第二章
   - 习题 [2-1](CrashCourse/Chapter02/2-1.py)
   - 习题 [2-2](CrashCourse/Chapter02/2-2.py)
@@ -27,8 +29,8 @@
   - 习题 [2-9](CrashCourse/Chapter02/2-9.py)
   - 习题 [2-10](CrashCourse/Chapter02/2-10.py)
   - 习题 [2-12](CrashCourse/Chapter02/2-12.py)
-  ---
-  
+
+---  
 - 第三章
   - 习题 [3-1](CrashCourse/Chapter03/3-1.py)
   - 习题 [3-2](CrashCourse/Chapter03/3-2.py)
@@ -41,6 +43,18 @@
   - 习题 [3-9](CrashCourse/Chapter03/3-9.py)
   - 习题 [3-10](CrashCourse/Chapter03/3-10.py)
   - 习题 [3-11](CrashCourse/Chapter03/3-11.py)
+
+---
+- 第四章
+  - 习题 [4-1](CrashCourse\Chapter04\4-1.py)
+  - 习题 [4-2](CrashCourse\Chapter04\4-2.py)
+  - 习题 [4-3](CrashCourse\Chapter04\4-3.py)
+  - 习题 [4-4](CrashCourse\Chapter04\4-4.py)
+  - 习题 [4-5](CrashCourse\Chapter04\4-5.py)
+  - 习题 [4-6](CrashCourse\Chapter04\4-6.py)
+  - 习题 [4-7](CrashCourse\Chapter04\4-7.py)
+  - 习题 [4-8](CrashCourse\Chapter04\4-8.py)
+  - 习题 [4-9](CrashCourse\Chapter04\4-9.py)
 ---
 - 一些笔记
   - 笔记 [关于 self](CrashCourse/Notes/飞船.md)
