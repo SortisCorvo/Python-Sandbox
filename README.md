@@ -46,15 +46,15 @@
 
 ---
 - 第四章
-  - 习题 [4-1](CrashCourse\Chapter04\4-1.py)
-  - 习题 [4-2](CrashCourse\Chapter04\4-2.py)
-  - 习题 [4-3](CrashCourse\Chapter04\4-3.py)
-  - 习题 [4-4](CrashCourse\Chapter04\4-4.py)
-  - 习题 [4-5](CrashCourse\Chapter04\4-5.py)
-  - 习题 [4-6](CrashCourse\Chapter04\4-6.py)
-  - 习题 [4-7](CrashCourse\Chapter04\4-7.py)
-  - 习题 [4-8](CrashCourse\Chapter04\4-8.py)
-  - 习题 [4-9](CrashCourse\Chapter04\4-9.py)
+  - 习题 [4-1](CrashCourse/Chapter04/4-1.py)
+  - 习题 [4-2](CrashCourse/Chapter04/4-2.py)
+  - 习题 [4-3](CrashCourse/Chapter04/4-3.py)
+  - 习题 [4-4](CrashCourse/Chapter04/4-4.py)
+  - 习题 [4-5](CrashCourse/Chapter04/4-5.py)
+  - 习题 [4-6](CrashCourse/Chapter04/4-6.py)
+  - 习题 [4-7](CrashCourse/Chapter04/4-7.py)
+  - 习题 [4-8](CrashCourse/Chapter04/4-8.py)
+  - 习题 [4-9](CrashCourse/Chapter04/4-9.py)
 ---
 - 一些笔记
   - 笔记 [关于 self](CrashCourse/Notes/飞船.md)
