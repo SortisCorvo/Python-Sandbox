@@ -59,6 +59,16 @@
   - 习题 [4-11](CrashCourse/Chapter04/4-11.py)
   - 习题 [4-12](CrashCourse/Chapter04/4-12.py)
   - 习题 [4-13](CrashCourse/Chapter04/4-13.py)
+
+---
+- 第六章
+  - 习题 [6-1](CrashCourse/Chapter06/6-1.py)
+  - 习题 [6-2](CrashCourse/Chapter06/6-2.py)
+  - 习题 [6-3](CrashCourse/Chapter06/6-3.py)
+  - 习题 [6-4](CrashCourse/Chapter06/6-4.py)
+  - 习题 [6-5](CrashCourse/Chapter06/6-5.py)
+  - 习题 [6-6](CrashCourse/Chapter06/6-6.py)
+
 ---
 - 一些笔记
   - 笔记 [关于 self](CrashCourse/Notes/飞船.md)
