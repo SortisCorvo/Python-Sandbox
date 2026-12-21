@@ -55,6 +55,10 @@
   - 习题 [4-7](CrashCourse/Chapter04/4-7.py)
   - 习题 [4-8](CrashCourse/Chapter04/4-8.py)
   - 习题 [4-9](CrashCourse/Chapter04/4-9.py)
+  - 习题 [4-10](CrashCourse/Chapter04/4-10.py)
+  - 习题 [4-11](CrashCourse/Chapter04/4-11.py)
+  - 习题 [4-12](CrashCourse/Chapter04/4-12.py)
+  - 习题 [4-13](CrashCourse/Chapter04/4-13.py)
 ---
 - 一些笔记
   - 笔记 [关于 self](CrashCourse/Notes/飞船.md)
