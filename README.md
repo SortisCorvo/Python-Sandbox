@@ -12,7 +12,7 @@
 ## 一、CrashCourse
 这是我学习 **Python** 的 **主线** 文件夹！  
 参考书是 *Eric Matthes* 著作的 **《Python编程：从入门到实践》（Python Crash Course）** ，这个文件夹里的文件名字就是 **原书的习题号**  
-**另外：** Python 是我在学完 `C` 和 `C++` 之后才开始碰的语言，所以前面几章的题目我写得飞快，笔记也很少（）
+**另外：** Python 是我在学完 `C` 和 `C++` 之后才开始碰的语言，所以前面几章的题目我写得飞快，笔记也很少()
 #### 目录
 - [你好，Python](Hello_python.py)
 
@@ -68,7 +68,18 @@
   - 习题 [6-4](CrashCourse/Chapter06/6-4.py)
   - 习题 [6-5](CrashCourse/Chapter06/6-5.py)
   - 习题 [6-6](CrashCourse/Chapter06/6-6.py)
+  - 习题 [6-7](CrashCourse/Chapter06/6-7.py)
+  - 习题 [6-8](CrashCourse/Chapter06/6-8.py)
+  - 习题 [6-9](CrashCourse/Chapter06/6-9.py)
+  - 习题 [6-10](CrashCourse/Chapter06/6-10.py)
+  - 习题 [6-11](CrashCourse/Chapter06/6-11.py)
+  - 习题 [6-12](CrashCourse/Chapter06/6-12.py)
 
+---
+- 第七章
+  - 习题 [7-1](CrashCourse/Chapter07/7-1.py)
+  - 习题 [7-2](CrashCourse/Chapter07/7-2.py)
+  - 习题 [7-3](CrashCourse/Chapter07/7-3.py)
 ---
 - 一些笔记
   - 笔记 [关于 self](CrashCourse/Notes/飞船.md)
