@@ -80,6 +80,13 @@
   - 习题 [7-1](CrashCourse/Chapter07/7-1.py)
   - 习题 [7-2](CrashCourse/Chapter07/7-2.py)
   - 习题 [7-3](CrashCourse/Chapter07/7-3.py)
+  - 习题 [7-4](CrashCourse/Chapter07/7-4.py)
+  - 习题 [7-5](CrashCourse/Chapter07/7-5.py)
+  - 习题 [7-6](CrashCourse/Chapter07/7-6.py)
+  - 习题 [7-7](CrashCourse/Chapter07/7-7.py)
+  - 习题 [7-8](CrashCourse/Chapter07/7-8.py)
+  - 习题 [7-9](CrashCourse/Chapter07/7-9.py)
+  - 习题 [7-10](CrashCourse/Chapter07/7-10.py)
 ---
 - 一些笔记
   - 笔记 [关于 self](CrashCourse/Notes/飞船.md)
