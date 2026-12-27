@@ -101,7 +101,13 @@
   - 习题 [8-9](CrashCourse/Chapter08/8-9.py)
   - 习题 [8-10](CrashCourse/Chapter08/8-10.py)
   - 习题 [8-11](CrashCourse/Chapter08/8-11.py)
-  - 习题 [8-12](CrashCourse/Chapter08/8-12.py)
+  - 习题 [8-12](CrashCourse/Chapter08/8-12.py) 
+  - 习题 [8-13](CrashCourse/Chapter08/8-13.py)
+  - 习题 [8-14](CrashCourse/Chapter08/8-14.py)
+  - 习题 [8-15](CrashCourse/Chapter08/8-15.py)
+    - [printing_models 类](CrashCourse/Chapter08/printing_models.py)
+  - 习题 [8-16](CrashCourse/Chapter08/8-16.py)
+    - [Catsss 类](CrashCourse/Chapter08/Catsss.py)
 
 ---
 - 一些笔记
