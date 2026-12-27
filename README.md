@@ -110,6 +110,20 @@
     - [Catsss 类](CrashCourse/Chapter08/Catsss.py)
 
 ---
+- 第九章
+  - 习题 [9-1](CrashCourse/Chapter09/9-1.py)
+  - 习题 [9-2](CrashCourse/Chapter09/9-2.py)
+  - 习题 [9-3](CrashCourse/Chapter09/9-3.py)
+  - 习题 [9-4](CrashCourse/Chapter09/9-4.py)
+  - 习题 [9-5](CrashCourse/Chapter09/9-5.py)
+  - 习题 [9-6](CrashCourse/Chapter09/9-6.py)
+  - 习题 [9-7](CrashCourse/Chapter09/9-7.py)
+  - 习题 [9-8](CrashCourse/Chapter09/9-8.py)
+  ---
+    - 笔记 [关于Class](CrashCourse/Chapter09/Notes/关于Class.md)
+
+
+---
 - 一些笔记
   - 笔记 [关于 self](CrashCourse/Notes/飞船.md)
   - 笔记 [`if` / `elif` 与重新赋值的坑](CrashCourse/Notes/题.md)
