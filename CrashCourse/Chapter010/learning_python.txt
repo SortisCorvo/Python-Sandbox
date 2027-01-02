@@ -1,0 +1,4 @@
+在 Python 你可以 创建变量
+在 Python 你可以 编写函数
+在 Python 你可以 编写自己的类
+在 Python 你可以 创作自己的游戏
