@@ -119,9 +119,25 @@
   - 习题 [9-6](CrashCourse/Chapter09/9-6.py)
   - 习题 [9-7](CrashCourse/Chapter09/9-7.py)
   - 习题 [9-8](CrashCourse/Chapter09/9-8.py)
+  - 习题 [9-10](CrashCourse/Chapter09/9-10.py)
+    - 配套文件 [Restaurant.py](CrashCourse/Chapter09/Restaurant.py)
+  - 习题 [9-11](CrashCourse/Chapter09/9-11.py)
+    - 配套文件 [TheUser.py](CrashCourse/Chapter09/TheUser.py)
+  - 习题 [9-12](CrashCourse/Chapter09/9-12.py)
+    - 配套文件 [Admin.py](CrashCourse/Chapter09/Admin.py)
+    - 配套文件 [User.py](CrashCourse/Chapter09/User.py)
+  - 习题 [9-13](CrashCourse/Chapter09/9-13.py)
+  - 习题 [9-14](CrashCourse/Chapter09/9-14.py)
+  - 习题 [9-15](CrashCourse/Chapter09/9-15.py)
   ---
     - 笔记 [关于Class](CrashCourse/Chapter09/Notes/关于Class.md)
 
+---
+- 第十章
+  - 习题 [10-1](CrashCourse/Chapter010/10-1.py)
+    - 配套文件 [learning_python.txt](CrashCourse/Chapter010/learning_python.txt)
+  - 习题 [10-2](CrashCourse/Chapter010/10-2.py)
+  - 习题 [10-3](CrashCourse/Chapter010/10-3.py)
 
 ---
 - 一些笔记
